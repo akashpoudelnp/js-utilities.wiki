@@ -18,20 +18,17 @@ const collection = new JSCollection(arr);
 
 collection.where('id', '>', 2).toArray();
 // Output: [{ id: 3, name: 'Joe' }]
+```
+
 Stay tuned for more examples and utility methods in the following pages!
 
-markdown
-Copy code
-
-**Wiki Page 3: JSCollection Utility Methods**
-JSCollection Utility Methods
+## JSCollection Utility Methods
 The JSCollection class comes with various utility methods that allow you to filter, manipulate, and extract data from your collections.
 
-Utility Methods Example
+### Utility Methods Example
 Here's an example demonstrating some of the utility methods available:
 
-javascript
-Copy code
+```javascript
 import { JSCollection } from 'neat-js-utilities';
 
 const arr = [
@@ -53,3 +50,4 @@ collection.where('id', '>', 2).last(); // { id: 3, name: 'Joe' }
 
 // Get the keys of the items where the id is greater than 2
 collection.where('id', '>', 2).keys('name'); // ['Joe']
+```
